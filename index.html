@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="file.css" />
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <div class="logo">MyPortfolio</div>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="social-links">
+        <a href="https://github.com/Kiran6496" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/kiran-sai-892a4936a/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero-section">
+      <h1>Hello, I'm V.Kiran</h1>
+      <p>Web Developer</p>
+      <a href="#projects" class="btn">View My Work</a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <img src="https://www.characterbazaar.com/_next/image?url=https%3A%2F%2Fserver.characterbazaar.com%2Fuploads%2Fgraphi_images%2FgraphiImage-1752140922904-963524598.webp&w=640&q=75" width="250" height="250" alt="Animated small guy icon" />
+             <div class="about-text">
+                    <p>
+                        I'm a passionate web developer specializing in creating,
+                        functional, and user-friendly websites. I enjoy solving problems and
+                        bringing ideas to life through code.
+                    </p>
+                    <h3>Skills</h3>
+                    <ul class="skills">
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript</li>
+                        <li>Git & GitHub</li>
+                        <li>Responsive Design</li>
+                    </ul>
+                </div>
+            </div>
+
+    <section id="projects" class="projects-section">
+      <h2>Projects</h2>
+      <article class="project">
+       
+        <h3>Project One</h3>
+        <img src="https://assets.decktopus.com/webflow/templates/team-portfolio-template/1.webp" alt="">
+        <p>My Team Portfolio</p>
+        <a href="https://github.com/Kiran6496/My-first-project" target="_blank" rel="noopener">Source Code</a>
+      </article>
+
+      <article class="project">
+        
+        <h3>Project Two</h3>
+        <img src="https://thumbs.dreamstime.com/b/dramatic-action-shot-cricket-player-man-white-clothes-striking-ball-golden-hour-match-highlighting-intensity-321650120.jpg" alt="">
+        <p>A Responsive Sheet of list of 5 cricketers.</p>
+        <a href="https://github.com/Kiran6496/index.html" target="_blank" rel="noopener">Source Code</a>
+      </article>
+
+           <article class="project">
+        <h3>Project Three</h3>
+        <img src="https://c8.alamy.com/comp/2HXP57B/work-in-progress-written-on-red-grungy-stamp-sign-2HXP57B.jpg" alt="">
+        <p>A fullstack app is being developed.Please wait patiently.</p>
+     
+        <a href="https://github.com/yourusername/project3" target="_blank" rel="noopener">Source Code</a>
+      </article>
+
+      
+
+    </section>
+
+    <section id="contact" class="contact-section">
+      <h2>Contact Me</h2>
+      <form id="contactForm" novalidate>
+        <div>
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required />
+          <span class="error" id="nameError"></span>
+        </div>
+        <div>
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required />
+          <span class="error" id="emailError"></span>
+        </div>
+        <div>
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+          <span class="error" id="messageError"></span>
+        </div>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Your Name. All rights reserved.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
